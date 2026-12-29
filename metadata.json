@@ -1,0 +1,6 @@
+{
+  "name": "SYNCSPACE",
+  "description": "Real-time communication and collaboration platform featuring multi-user WebRTC video calling, screen sharing, file sharing, and a synchronized collaborative whiteboard.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
